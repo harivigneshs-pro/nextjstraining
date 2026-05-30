@@ -3,8 +3,8 @@
 import { useState } from "react";
 import saveFeedback, { type Feedback } from "../actions/feedback";
 
-function FeedbackForm() {
-  const [feedbacks, setFeedbacks] = useState<Feedback[]>([]);
+function FeedbackForm({ initialFeedbacks = [] }: { initialFeedbacks?: Feedback[] }) {
+  const [feedbacks, setFeedbacks] = useState<Feedback[]>(initialFeedbacks);
   const [name, setName] = useState("");
   const [message, setMessage] = useState("");
 

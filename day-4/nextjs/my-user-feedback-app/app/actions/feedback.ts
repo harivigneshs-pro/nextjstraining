@@ -32,4 +32,14 @@ async function saveFeedback(name: string, message: string) {
   }
 }
 
+export async function getFeedbacks(): Promise<Feedback[]> {
+  try {
+    const fileContent = await fs.readFile(filePath, "utf-8");
+    return JSON.parse(fileContent);
+  } catch (e) {
+    console.log(e);
+    return [];
+  }
+}
+
 export default saveFeedback;
