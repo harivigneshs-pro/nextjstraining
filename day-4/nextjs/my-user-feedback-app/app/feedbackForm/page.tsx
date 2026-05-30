@@ -11,7 +11,7 @@ function FeedbackForm() {
   async function handleSubmit(e: any) {
     e.preventDefault();
     
-    if (!name || !message) return;
+    //if (!name || !message) return;
 
     setFeedbacks([...feedbacks, { name, message }]);
     
@@ -23,26 +23,26 @@ function FeedbackForm() {
 
   return (
     <div>
-      <h2>User Feedback</h2>
+      <h2>Feedback!!!!</h2>
       
       <form onSubmit={handleSubmit}>
         <input 
           type="text" 
           value={name} 
           onChange={(e) => setName(e.target.value)} 
-          placeholder="Name"
+          placeholder="enter your Name"
           required
-        />
+        /><br/>
         <textarea 
           value={message} 
           onChange={(e) => setMessage(e.target.value)} 
-          placeholder="Message"
+          placeholder="enter your Message"
           required
-        />
-        <button type="submit">Submit</button>
+        /><br/>
+        <button type="submit"> please Submit to send the message</button>
       </form>
 
-      <h3>Feedbacks received:</h3>
+      <h3>user feed received:</h3>
       {feedbacks?.map((item, index) => (
         <div key={index}>
           <strong>{item.name}</strong>
