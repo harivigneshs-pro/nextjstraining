@@ -72,7 +72,7 @@ const totalCount = reviews.length;
         setReviews([saved, ...reviews]); // Prepend new review
       }
       setName("");
-      setEmail("");
+      setEmail("");+
       setReviewText("");
       setRating(0);
       setLoading(false);
